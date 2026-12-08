@@ -1,0 +1,14 @@
+<Solution>
+  <Folder Name="/Solution Items/">
+    <File Path=".gitignore" />
+    <File Path="CLAUDE.md" />
+    <File Path="LICENSE" />
+    <File Path="README.md" />
+  </Folder>
+  <Folder Name="/src/">
+    <Project Path="src/MapearAuto/MapearAuto.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/MapearAuto.Tests/MapearAuto.Tests.csproj" />
+  </Folder>
+</Solution>
