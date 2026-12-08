@@ -7,7 +7,7 @@
     <LangVersion>latest</LangVersion>
     <RootNamespace>MapearAuto</RootNamespace>
     <PackageId>MapearAuto</PackageId>
-    <Version>1.0.0-preview.1</Version>
+    <Version>1.0.0</Version>
     <Description>Biblioteca leve de mapeamento entre entidades e DTOs, sem dependências, com API compatível com o subconjunto mais usado do AutoMapper (Profile, CreateMap, ForMember, MapFrom...).</Description>
     <Authors>Filipe Kanitz</Authors>
     <Copyright>Copyright (c) 2026 Filipe Kanitz</Copyright>
